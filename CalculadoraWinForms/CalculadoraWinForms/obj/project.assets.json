@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "D:\\Proyectos de VS\\Proyectos_CURSO-PROM-POO\\CalculadoraWinForms\\CalculadoraWinForms\\CalculadoraWinForms.csproj",
+      "projectUniqueName": "D:\\Proyectos de VS\\PROYECTOS-ENTREGADOS-CURSO POO\\Repositorio---Curso-de-POO-C--master\\CalculadoraWinForms\\CalculadoraWinForms\\CalculadoraWinForms.csproj",
       "projectName": "CalculadoraWinForms",
-      "projectPath": "D:\\Proyectos de VS\\Proyectos_CURSO-PROM-POO\\CalculadoraWinForms\\CalculadoraWinForms\\CalculadoraWinForms.csproj",
+      "projectPath": "D:\\Proyectos de VS\\PROYECTOS-ENTREGADOS-CURSO POO\\Repositorio---Curso-de-POO-C--master\\CalculadoraWinForms\\CalculadoraWinForms\\CalculadoraWinForms.csproj",
       "packagesPath": "C:\\Users\\olive\\.nuget\\packages\\",
-      "outputPath": "D:\\Proyectos de VS\\Proyectos_CURSO-PROM-POO\\CalculadoraWinForms\\CalculadoraWinForms\\obj\\",
+      "outputPath": "D:\\Proyectos de VS\\PROYECTOS-ENTREGADOS-CURSO POO\\Repositorio---Curso-de-POO-C--master\\CalculadoraWinForms\\CalculadoraWinForms\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\olive\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -72,7 +72,7 @@
             "privateAssets": "none"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.403/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.404/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",

@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Ejercicio1_Personas/Ejercicio1_Personas.csproj" />
+  <Project Path="Ejercicio2_Vehiculos/Ejercicio2_Vehiculos.csproj" />
+  <Project Path="Ejercicio3_Empleados/Ejercicio3_Empleados.csproj" />
+  <Project Path="Ejercicio4_Productos/Ejercicio4_Productos.csproj" />
+  <Project Path="Ejercicio5_Personajes/Ejercicio5_Personajes.csproj" />
+</Solution>

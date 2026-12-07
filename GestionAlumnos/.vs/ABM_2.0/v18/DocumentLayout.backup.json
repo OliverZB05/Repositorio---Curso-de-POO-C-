@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Proyectos de VS\\PROYECTOS-ENTREGADOS-CURSO POO\\Repositorio---Curso-de-POO-C--master\\GestionAlumnos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1ED73A17-E95A-457E-B78A-5DD7008F0EE6}|Formularios\\Formularios.csproj|d:\\proyectos de vs\\proyectos-entregados-curso poo\\repositorio---curso-de-poo-c--master\\gestionalumnos\\formularios\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ED73A17-E95A-457E-B78A-5DD7008F0EE6}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ED73A17-E95A-457E-B78A-5DD7008F0EE6}|Formularios\\Formularios.csproj|d:\\proyectos de vs\\proyectos-entregados-curso poo\\repositorio---curso-de-poo-c--master\\gestionalumnos\\formularios\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{1ED73A17-E95A-457E-B78A-5DD7008F0EE6}|Formularios\\Formularios.csproj|solutionrelative:formularios\\frmprincipal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmPrincipal.cs",
+              "DocumentMoniker": "D:\\Proyectos de VS\\PROYECTOS-ENTREGADOS-CURSO POO\\Repositorio---Curso-de-POO-C--master\\GestionAlumnos\\Formularios\\FrmPrincipal.cs",
+              "RelativeDocumentMoniker": "Formularios\\FrmPrincipal.cs",
+              "ToolTip": "D:\\Proyectos de VS\\PROYECTOS-ENTREGADOS-CURSO POO\\Repositorio---Curso-de-POO-C--master\\GestionAlumnos\\Formularios\\FrmPrincipal.cs",
+              "RelativeToolTip": "Formularios\\FrmPrincipal.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAmwAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T19:47:31.541Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmPrincipal.cs [Design]",
+              "DocumentMoniker": "D:\\Proyectos de VS\\PROYECTOS-ENTREGADOS-CURSO POO\\Repositorio---Curso-de-POO-C--master\\GestionAlumnos\\Formularios\\FrmPrincipal.cs",
+              "RelativeDocumentMoniker": "Formularios\\FrmPrincipal.cs",
+              "ToolTip": "D:\\Proyectos de VS\\PROYECTOS-ENTREGADOS-CURSO POO\\Repositorio---Curso-de-POO-C--master\\GestionAlumnos\\Formularios\\FrmPrincipal.cs [Design]",
+              "RelativeToolTip": "Formularios\\FrmPrincipal.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T19:43:08.679Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

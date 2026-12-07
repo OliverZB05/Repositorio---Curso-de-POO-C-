@@ -50,6 +50,7 @@
             this.txtMonto.Name = "txtMonto";
             this.txtMonto.Size = new System.Drawing.Size(100, 20);
             this.txtMonto.TabIndex = 1;
+            this.txtMonto.TextChanged += new System.EventHandler(this.txtMonto_TextChanged);
             // 
             // btnCalcular
             // 
@@ -68,6 +69,7 @@
             this.lstDetalle.Name = "lstDetalle";
             this.lstDetalle.Size = new System.Drawing.Size(363, 238);
             this.lstDetalle.TabIndex = 4;
+            this.lstDetalle.SelectedIndexChanged += new System.EventHandler(this.lstDetalle_SelectedIndexChanged);
             // 
             // Form1
             // 

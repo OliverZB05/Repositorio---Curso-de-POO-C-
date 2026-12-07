@@ -10,7 +10,7 @@ namespace CajeroAutomatico
             InitializeComponent();
         }
 
-        // Dejamos este método vacío para que el diseñador no tire error
+        // Este método queda vacío para que el diseñador no tire error
         private void label1_Click(object sender, EventArgs e)
         {
         }
@@ -56,6 +56,16 @@ namespace CajeroAutomatico
                                 MessageBoxButtons.OK,
                                 MessageBoxIcon.Information);
             }
+        }
+
+        private void txtMonto_TextChanged(object sender, EventArgs e)
+        {
+
+        }
+
+        private void lstDetalle_SelectedIndexChanged(object sender, EventArgs e)
+        {
+
         }
     }
 }

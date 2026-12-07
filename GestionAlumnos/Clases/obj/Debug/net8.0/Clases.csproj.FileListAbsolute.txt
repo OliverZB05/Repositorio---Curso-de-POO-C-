@@ -1,0 +1,24 @@
+D:\Proyectos de VS\Proyectos_CURSO-PROM-POO\GestionAlumnos\Clases\bin\Debug\net8.0\Clases.deps.json
+D:\Proyectos de VS\Proyectos_CURSO-PROM-POO\GestionAlumnos\Clases\bin\Debug\net8.0\Clases.dll
+D:\Proyectos de VS\Proyectos_CURSO-PROM-POO\GestionAlumnos\Clases\bin\Debug\net8.0\Clases.pdb
+D:\Proyectos de VS\Proyectos_CURSO-PROM-POO\GestionAlumnos\Clases\obj\Debug\net8.0\Clases.csproj.AssemblyReference.cache
+D:\Proyectos de VS\Proyectos_CURSO-PROM-POO\GestionAlumnos\Clases\obj\Debug\net8.0\Clases.GeneratedMSBuildEditorConfig.editorconfig
+D:\Proyectos de VS\Proyectos_CURSO-PROM-POO\GestionAlumnos\Clases\obj\Debug\net8.0\Clases.AssemblyInfoInputs.cache
+D:\Proyectos de VS\Proyectos_CURSO-PROM-POO\GestionAlumnos\Clases\obj\Debug\net8.0\Clases.AssemblyInfo.cs
+D:\Proyectos de VS\Proyectos_CURSO-PROM-POO\GestionAlumnos\Clases\obj\Debug\net8.0\Clases.csproj.CoreCompileInputs.cache
+D:\Proyectos de VS\Proyectos_CURSO-PROM-POO\GestionAlumnos\Clases\obj\Debug\net8.0\Clases.dll
+D:\Proyectos de VS\Proyectos_CURSO-PROM-POO\GestionAlumnos\Clases\obj\Debug\net8.0\refint\Clases.dll
+D:\Proyectos de VS\Proyectos_CURSO-PROM-POO\GestionAlumnos\Clases\obj\Debug\net8.0\Clases.pdb
+D:\Proyectos de VS\Proyectos_CURSO-PROM-POO\GestionAlumnos\Clases\obj\Debug\net8.0\ref\Clases.dll
+D:\Proyectos de VS\PROYECTOS-ENTREGADOS-CURSO POO\Repositorio---Curso-de-POO-C--master\GestionAlumnos\Clases\bin\Debug\net8.0\Clases.deps.json
+D:\Proyectos de VS\PROYECTOS-ENTREGADOS-CURSO POO\Repositorio---Curso-de-POO-C--master\GestionAlumnos\Clases\bin\Debug\net8.0\Clases.dll
+D:\Proyectos de VS\PROYECTOS-ENTREGADOS-CURSO POO\Repositorio---Curso-de-POO-C--master\GestionAlumnos\Clases\bin\Debug\net8.0\Clases.pdb
+D:\Proyectos de VS\PROYECTOS-ENTREGADOS-CURSO POO\Repositorio---Curso-de-POO-C--master\GestionAlumnos\Clases\obj\Debug\net8.0\Clases.csproj.AssemblyReference.cache
+D:\Proyectos de VS\PROYECTOS-ENTREGADOS-CURSO POO\Repositorio---Curso-de-POO-C--master\GestionAlumnos\Clases\obj\Debug\net8.0\Clases.GeneratedMSBuildEditorConfig.editorconfig
+D:\Proyectos de VS\PROYECTOS-ENTREGADOS-CURSO POO\Repositorio---Curso-de-POO-C--master\GestionAlumnos\Clases\obj\Debug\net8.0\Clases.AssemblyInfoInputs.cache
+D:\Proyectos de VS\PROYECTOS-ENTREGADOS-CURSO POO\Repositorio---Curso-de-POO-C--master\GestionAlumnos\Clases\obj\Debug\net8.0\Clases.AssemblyInfo.cs
+D:\Proyectos de VS\PROYECTOS-ENTREGADOS-CURSO POO\Repositorio---Curso-de-POO-C--master\GestionAlumnos\Clases\obj\Debug\net8.0\Clases.csproj.CoreCompileInputs.cache
+D:\Proyectos de VS\PROYECTOS-ENTREGADOS-CURSO POO\Repositorio---Curso-de-POO-C--master\GestionAlumnos\Clases\obj\Debug\net8.0\Clases.dll
+D:\Proyectos de VS\PROYECTOS-ENTREGADOS-CURSO POO\Repositorio---Curso-de-POO-C--master\GestionAlumnos\Clases\obj\Debug\net8.0\refint\Clases.dll
+D:\Proyectos de VS\PROYECTOS-ENTREGADOS-CURSO POO\Repositorio---Curso-de-POO-C--master\GestionAlumnos\Clases\obj\Debug\net8.0\Clases.pdb
+D:\Proyectos de VS\PROYECTOS-ENTREGADOS-CURSO POO\Repositorio---Curso-de-POO-C--master\GestionAlumnos\Clases\obj\Debug\net8.0\ref\Clases.dll
